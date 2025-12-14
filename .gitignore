@@ -1,0 +1,16 @@
+ 
+# dependencies
+backend/node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment variables
+backend/.env
+
+# build output
+dist/
+build/
+backend/src/db/migrations
